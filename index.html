@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shmemorize</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<script src="jquery.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<form id="textentry">
+<textarea placeholder="Type or paste what you want to memorize here" rows=20 cols=80 id="usertext"></textarea>
+<br/>
+<input type="submit" value="Start memorizing" id="submit">
+</form>
+<form id="managedisplay" class="hide">
+<input type="submit" value="Show all" id="show">
+<input type="submit" value="Show only initials" id="initials">
+<input type="submit" value="Hide all words" id="hide">
+<br/>
+<input type="submit" value="Make it harder" id="harder">
+<input type="submit" value="Make it easier" id="easier">
+</form>
+<br/>
+<span id="display" class="hide"></span>
+</body>
